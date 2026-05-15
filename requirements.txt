@@ -1,0 +1,6 @@
+wheel>=0.42.0
+pillow>=10.0.0
+numpy==1.26.0
+PyOpenGL>=3.1.7
+glumpy>=1.2.1
+glfw>=2.6.0

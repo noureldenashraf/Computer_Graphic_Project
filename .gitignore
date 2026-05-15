@@ -1,0 +1,15 @@
+.venv312/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+.DS_Store
+*.swp
+*.swo
+.coverage.*
