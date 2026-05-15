@@ -60,14 +60,6 @@ src/
 tests/                    # pytest suite
 ```
 
-## Submission notes
-
-For the course document (`CG_practical_project_<YourName>_<StudentID>`):
-
-1. Paste the full source from `src/` and list dependencies from `requirements.txt`.
-2. Add screenshots or a short screen recording of `python -m src.main`.
-3. Mention bonus features: index buffer + per-face texture atlas mapping.
-
 ## Dependencies (course list)
 
 - wheel, pillow, numpy==1.26.0, PyOpenGL, glumpy, glfw
